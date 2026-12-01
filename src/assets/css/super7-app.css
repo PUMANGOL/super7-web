@@ -28,6 +28,71 @@
   text-decoration: underline;
 }
 
+/* Contacto de suporte na ponta direita da faixa do topo (Header.tsx, SupportContact).
+   A informação do levantamento encosta-se a ele, separada por um traço fino. */
+.s7-faixa .s7-faixa__dir {
+  margin-left: auto;
+}
+.s7-faixa .s7-faixa__suporte {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  align-self: center;
+  gap: 0.5rem;
+  /* Alvo de toque mais alto do que a linha, sem aumentar a faixa */
+  margin-block: -8px;
+  padding-block: 8px;
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.s7-faixa__suporte strong {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+}
+.s7-faixa__suporte:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.s7-faixa__suporte:focus-visible {
+  outline: 2px solid #f6c85f;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+/* Traço fino a separar do levantamento (só quando essa informação está à vista) */
+@media (min-width: 1231px) {
+  .s7-faixa .s7-faixa__suporte {
+    padding-left: 24px;
+  }
+  .s7-faixa__suporte::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    height: 1.4em;
+    border-left: 1px solid rgba(243, 239, 226, 0.24);
+    translate: 0 -50%;
+  }
+}
+/* Pouco espaço para as três informações numa linha: do suporte fica o ícone e o número */
+@media (min-width: 1231px) and (max-width: 1290px) {
+  .s7-faixa__suporte-rotulo {
+    display: none;
+  }
+}
+/* Tablet e telemóvel: as três informações já não cabem numa linha. A faixa fica com a campanha e o suporte
+   (o levantamento continua no banner e no checkout); se nem assim couberem lado a lado, o suporte passa
+   para a linha de baixo em vez de apertar o texto da campanha. */
+@media (max-width: 1230px) {
+  .s7-faixa .s7-faixa__dir {
+    display: none;
+  }
+  .s7-faixa__in {
+    flex-wrap: wrap;
+  }
+}
+
 /* As secções com âncora ficam visíveis debaixo do cabeçalho fixo */
 .s7-seccao[id] {
   scroll-margin-top: 140px;

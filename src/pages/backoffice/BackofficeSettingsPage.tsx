@@ -368,7 +368,7 @@ function SettingsForm({
               <span>
                 <strong>Tema de Natal</strong>
                 <small>
-                  Adereços natalícios na loja: gorro no logótipo, enfeites e luzes no banner, azevinho nas cestas.
+                  Adereços natalícios na loja: enfeites e luzes no banner, azevinho nas cestas. O logótipo não muda.
                   Só aparece durante a campanha de Natal; desligado, a loja fica com o aspecto habitual.
                 </small>
               </span>

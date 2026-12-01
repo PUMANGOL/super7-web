@@ -39,7 +39,8 @@ export function IconSprite() {
         <symbol id="i-lixo" viewBox="0 0 24 24"><path d="M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13M10 11v5.5M14 11v5.5" /></symbol>
         <symbol id="i-filtro" viewBox="0 0 24 24"><path d="M4 6.5h16M7 12h10M10 17.5h4" /></symbol>
         <symbol id="i-telemovel" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2" /><path d="M11 18h2" /></symbol>
-        <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3 5 5.5v6c0 4.5 3 7.7 7 9.5 4-1.8 7-5 7-9.5v-6L12 3Z" /><path d="m9 12 2.2 2.2L15 10.4" /></symbol>
+        <symbol id="i-telefone" viewBox="0 0 24 24"><path d="M21 16.5v2.7a1.8 1.8 0 0 1-1.96 1.8 17.8 17.8 0 0 1-7.77-2.76 17.5 17.5 0 0 1-5.4-5.4A17.8 17.8 0 0 1 3.1 5.03 1.8 1.8 0 0 1 4.9 3.07h2.7a1.8 1.8 0 0 1 1.8 1.55c.11.86.32 1.7.63 2.52a1.8 1.8 0 0 1-.4 1.9L8.47 10.2a14.4 14.4 0 0 0 5.4 5.4l1.14-1.15a1.8 1.8 0 0 1 1.9-.4c.81.3 1.66.52 2.52.63A1.8 1.8 0 0 1 21 16.5Z" /></symbol>
+        <symbol id="i-escudo"viewBox="0 0 24 24"><path d="M12 3 5 5.5v6c0 4.5 3 7.7 7 9.5 4-1.8 7-5 7-9.5v-6L12 3Z" /><path d="m9 12 2.2 2.2L15 10.4" /></symbol>
         <symbol id="i-box" viewBox="0 0 24 24"><path d="m3.5 7.5 8.5-4 8.5 4v9l-8.5 4-8.5-4v-9Z" /><path d="m3.5 7.5 8.5 4 8.5-4M12 11.5v9" /></symbol>
         <symbol id="i-bottle" viewBox="0 0 24 24"><path d="M10 2.5h4v3l1.5 3.5v11a1.5 1.5 0 0 1-1.5 1.5h-4A1.5 1.5 0 0 1 8.5 20V9L10 5.5v-3Z" /><path d="M8.5 13h7" /></symbol>
         <symbol id="i-basket" viewBox="0 0 24 24"><path d="M3.5 10h17l-1.6 9.5H5.1L3.5 10Z" /><path d="m8 10 3-6M16 10l-3-6M9 13.5v3M12 13.5v3M15 13.5v3" /></symbol>

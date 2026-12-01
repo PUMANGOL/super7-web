@@ -1,27 +1,11 @@
 /*
  * Adereços do tema de Natal (super7-natal.css). Todos decorativos: aria-hidden, sem foco e sem cliques.
  * Desenhos simples em SVG, nas cores da marca (vermelho, verde, dourado e branco).
+ * O logótipo do Super7 fica sempre intacto: nenhum adereço se sobrepõe à marca.
  */
 import type { CSSProperties } from 'react';
 
 const cssVars = (vars: Record<string, string | number>) => vars as CSSProperties;
-
-/** Gorro do Pai Natal (no "S" do logótipo). O corpo e o pompom balançam devagar. */
-export function Gorro({ className = '' }: { className?: string }) {
-  return (
-    <svg className={`s7-gorro ${className}`} viewBox="0 0 64 52" aria-hidden="true" focusable="false">
-      <g className="s7-gorro__corpo">
-        <path d="M9 38 Q12 10 44 9 Q56 9 58 21 Q51 15 45 19 Q52 27 55 38 Z" fill="#de1827" />
-        <path d="M45 19 Q52 27 55 38 L47 38 Q46 28 45 19 Z" fill="#b31220" />
-        <path d="M16 33 Q18 17 35 12.5" fill="none" stroke="#fff" strokeOpacity="0.28" strokeWidth="3" strokeLinecap="round" />
-        <circle cx="58" cy="22" r="6.5" fill="#fff" />
-        <circle cx="59.5" cy="24" r="3.5" fill="#ece6da" />
-      </g>
-      <rect x="4" y="34" width="56" height="13" rx="6.5" fill="#fff" />
-      <rect x="6" y="41" width="52" height="5" rx="2.5" fill="#ece6da" />
-    </svg>
-  );
-}
 
 /** Raminho de azevinho: duas folhas e três bagas (as bagas brilham de vez em quando). */
 export function Azevinho({ className = '' }: { className?: string }) {

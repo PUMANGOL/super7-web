@@ -6,24 +6,40 @@ import { inCampaign } from '../../catalog/query';
 import { useStoreCopy } from '../../catalog/storeCopy';
 import { useCatalog } from '../../catalog/useCatalog';
 import { useCampaigns } from '../../catalog/useStoreSettings';
+import { STORE } from '../../config/store';
 import { useCart } from '../../context/cart';
-import { plural } from '../../utils/format';
+import { formatPhone, plural } from '../../utils/format';
 import { Icon } from './Icon';
 import { MapLink } from './MapLink';
-import { Azevinho, Gorro } from './natal/Aderecos';
+import { Azevinho } from './natal/Aderecos';
 import { useTemaNatal } from './natal/tema';
 
 /**
  * Logótipo oficial do Super7 (versão branca, `light`, para fundos escuros) seguido de "digital".
- * `hat`: gorro do Pai Natal no "S" (tema de Natal).
+ * É a marca: não leva adereços nem alterações, nem com o tema de Natal.
  */
-export function Logo({ light = false, hat = false }: { light?: boolean; hat?: boolean }) {
+export function Logo({ light = false }: { light?: boolean }) {
   return (
     <Link className={light ? 's7-logo s7-logo--claro' : 's7-logo'} to="/" aria-label="Super7 Digital, página inicial">
       <img className="s7-logo__img" src={light ? logoSuper7Branco : logoSuper7} alt="" width={446} height={160} />
       <span className="s7-logo__digital">digital</span>
-      {hat && <Gorro className="s7-logo__gorro" />}
     </Link>
+  );
+}
+
+/** Contacto de suporte na faixa do topo: em telemóvel, tocar liga para o número. */
+function SupportContact() {
+  const number = formatPhone(STORE.supportPhone);
+  return (
+    <a
+      className="s7-faixa__suporte"
+      href={`tel:${STORE.supportDialCode}${STORE.supportPhone}`}
+      aria-label={`Ligar para o suporte: ${number}`}
+    >
+      <Icon name="telefone" />
+      <span className="s7-faixa__suporte-rotulo">Suporte</span>
+      <strong>{number}</strong>
+    </a>
   );
 }
 
@@ -63,6 +79,7 @@ function CampaignBand() {
             {copy.homeDelivery ? ' ou receba-a em casa' : ''}
           </span>
         </p>
+        <SupportContact />
       </div>
     </div>
   );
@@ -237,7 +254,7 @@ export function Header() {
       <CampaignBand />
       <header className="s7-cabecalho" ref={headerRef}>
         <div className="s7-contentor s7-cabecalho__in">
-          <Logo hat={temaNatal} />
+          <Logo />
           <SearchForm key={q} initial={q} />
           <div className="s7-cabecalho__accoes">
             <Link className="s7-accao" to="/encomenda">
