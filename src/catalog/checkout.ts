@@ -16,7 +16,7 @@ export interface OrderNoteParts {
   paymentMethod: PaymentMethod;
   paymentPhone: string;
   nif: string;
-  /** Número associado ao Via ou do cartão Via. */
+  /** Número do cartão Via. */
   via: string;
   /** A API ainda não guarda o número Via (`viaCardNumber` em GET /checkout/options): segue nas observações. */
   viaInNotes: boolean;

@@ -36,7 +36,7 @@ interface CheckoutForm {
   phone: string;
   email: string;
   nif: string;
-  /** Número associado ao Via ou do cartão Via (opcional). */
+  /** Número do cartão Via (opcional). */
   via: string;
   delivery: DeliveryType;
   pickupPostId: string;
@@ -542,7 +542,7 @@ export function CheckoutPage() {
                   name="via"
                   label={
                     <>
-                      Número associado ao Via / Número do cartão Via <small>(opcional)</small>
+                      Número do cartão Via <small>(opcional)</small>
                     </>
                   }
                   error={errors.via}

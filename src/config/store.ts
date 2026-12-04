@@ -113,7 +113,7 @@ export const STORE = {
   /** Produtos por página no catálogo. */
   pageSize: 12,
   /** Contacto de suporte ao cliente (faixa do topo da loja): número nacional, só algarismos. */
-  supportPhone: '948871168',
+  supportPhone: '949871168',
   /** Indicativo de Angola, para a ligação `tel:` funcionar em qualquer telemóvel. */
   supportDialCode: '+244',
 } as const;

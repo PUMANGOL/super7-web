@@ -273,7 +273,7 @@ export interface OrderCustomer {
   location: string;
   /** Proposto: NIF para a factura. */
   nif?: string | null;
-  /** Opcional: número associado ao Via ou do cartão Via. */
+  /** Opcional: número do cartão Via. */
   viaCardNumber?: string | null;
 }
 
